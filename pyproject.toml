@@ -1,0 +1,8 @@
+[project]
+name = "damage_calc"
+version = "0.1.0"
+description = ""
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.38",
+]

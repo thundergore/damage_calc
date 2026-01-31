@@ -91,3 +91,12 @@ venv.bak/
 .dmypy.json
 .pyre/
 .pytype/
+
+# uv + direnv
+.venv/
+.direnv/
+.envrc
+# Python build artifacts
+*.pyc
+# macOS junk
+__MACOSX/
